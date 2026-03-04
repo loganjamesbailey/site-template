@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Site Template
 
-## Getting Started
+A universal design system template for building websites with Next.js. Rooted in Dieter Rams' 10 principles, the Golden Ratio, Fibonacci spacing, and organic geometry.
 
-First, run the development server:
+## Quick Start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## How to Use This Template
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Clone from template** (GitHub "Use this template" or `gh repo create --template`)
+2. **Edit `src/styles/project-tokens.css`** — define your project's colors and fonts
+3. **Build your pages** in `src/app/`
+4. **Tell Claude Code** your project's aesthetic and it will apply the full design system automatically (it reads `CLAUDE.md`)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## What Changes Per Project
 
-## Learn More
+| File | Changes? |
+|------|----------|
+| `CLAUDE.md` | Never |
+| `src/styles/design-tokens.css` | Never |
+| `src/styles/project-tokens.css` | Every project (colors + fonts) |
+| `src/app/` | Every project (content + pages) |
 
-To learn more about Next.js, take a look at the following resources:
+## Design System Overview
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Spacing:** Fibonacci sequence (4, 7, 11, 18, 29, 47, 76, 123, 199)
+- **Type scale:** Golden ratio steps (each size = previous x 1.618)
+- **Border radii:** Asymmetric petal-inspired curves
+- **Colors:** 7-group architecture (primary, secondary, accent, signature, warm, dark, light)
+- **Layouts:** Golden ratio splits (61.8% / 38.2%)
+- **Fonts:** Exactly 3 per project (display, body, accent)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+See `docs/universal-design-principles.html` for an interactive visual reference.
 
-## Deploy on Vercel
+See `docs/examples/victorian-dahlia-tokens.css` for an example project expression.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Tech Stack
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Next.js (App Router) + TypeScript
+- Tailwind CSS + CSS custom properties
+- Dark theme default
